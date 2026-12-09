@@ -13,35 +13,35 @@ My featured projects:
   <tr>
     <td align="center" width="20%">
       <a href="https://swiftshift.app">
-        <img src="https://raw.githubusercontent.com/pablopunk/SwiftShift/main/assets/icon.png" width="64" alt="Swift Shift" /><br />
+        <img src="https://raw.githubusercontent.com/pablopunk/SwiftShift/main/assets/icon.png" width="58" height="58" alt="Swift Shift" /><br />
         <b>Swift Shift</b>
       </a><br />
       <sub>Sweet window management for macOS</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/pablopunk/nvm">
-        <img src="https://raw.githubusercontent.com/pablopunk/nvm/main/src/backend/public/icon.png" width="64" alt="Nevermind" /><br />
+        <img src="https://raw.githubusercontent.com/pablopunk/nvm/main/src/backend/public/icon.png" width="53" height="53" alt="Nevermind" /><br />
         <b>Nevermind</b>
       </a><br />
       <sub>The command palette that extends itself</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/pablopunk/spotifin">
-        <img src="https://raw.githubusercontent.com/pablopunk/spotifin/main/assets/branding/app_icon.png" width="64" alt="Spotifin" /><br />
+        <img src="https://raw.githubusercontent.com/pablopunk/spotifin/main/assets/branding/app_icon.png" width="61" height="61" alt="Spotifin" /><br />
         <b>Spotifin</b>
       </a><br />
-      <sub>Spotify-style player for Jellyfin. Everywhere you go</sub>
+      <sub>Spotify-style player for Jellyfin. Everywhere</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/pablopunk/mousetrap">
-        <img src="https://raw.githubusercontent.com/pablopunk/mousetrap/main/assets/AppIcon.png" width="64" alt="Mousetrap" /><br />
+        <img src="https://raw.githubusercontent.com/pablopunk/mousetrap/main/assets/AppIcon.png" width="64" height="64" alt="Mousetrap" /><br />
         <b>Mousetrap</b>
       </a><br />
       <sub>Get it? Keyboard-driven mouse for macOS</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/pablopunk/pi.nvim">
-        <img src="https://skillicons.dev/icons?i=neovim" width="64" alt="pi.nvim" /><br />
+        <img src="https://skillicons.dev/icons?i=neovim" width="53" height="53" alt="pi.nvim" /><br />
         <b>pi.nvim</b>
       </a><br />
       <sub>The only AI assistant that fits Neovim</sub>
@@ -55,19 +55,19 @@ My featured projects:
 <table>
   <tr><th colspan="4" align="left">🌐 webs</th></tr>
   <tr>
-    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/pablopunk.com/main/public/favicon/favicon-32x32.png" width="20" alt="" valign="middle" /> <a href="https://pablopunk.com">pablopunk.com</a></nobr></td>
+    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/pablopunk.com/main/public/favicon/favicon-32x32.png" height="20" alt="" valign="middle" /> <a href="https://pablopunk.com">pablopunk.com</a></nobr></td>
     <td><img src="https://skillicons.dev/icons?i=astro,ts" alt="Astro, TypeScript" height="20" /></td>
     <td>Personal website and blog</td>
     <td>2017</td>
   </tr>
   <tr>
-    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/vimcolors.org/master/public/meta/favicon-32x32.png" width="20" alt="" valign="middle" /> <a href="https://vimcolors.org">vimcolors.org</a></nobr></td>
+    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/vimcolors.org/master/public/meta/favicon-32x32.png" height="20" alt="" valign="middle" /> <a href="https://vimcolors.org">vimcolors.org</a></nobr></td>
     <td><img src="https://skillicons.dev/icons?i=nextjs,ts" alt="Next.js, TypeScript" height="20" /></td>
     <td>Generate custom Vim/Neovim colorschemes easily</td>
     <td>2018</td>
   </tr>
   <tr>
-    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/time/master/public/favicon-32x32.png" width="20" alt="" valign="middle" /> <a href="https://time.pablopunk.com">time</a></nobr></td>
+    <td><nobr><img src="https://raw.githubusercontent.com/pablopunk/time/master/public/favicon-32x32.png" height="20" alt="" valign="middle" /> <a href="https://time.pablopunk.com">time</a></nobr></td>
     <td><img src="https://skillicons.dev/icons?i=nextjs,ts" alt="Next.js, TypeScript" height="20" /></td>
     <td>The simplest yet configurable online clock</td>
     <td>2020</td>
@@ -111,7 +111,7 @@ My featured projects:
   </tr>
   <tr>
     <td><a href="https://github.com/pablopunk/chronocube">Chronocube</a></td>
-    <td><img src="https://skillicons.dev/icons?i=electron" alt="Electron" width="20" /></td>
+    <td><img src="https://skillicons.dev/icons?i=electron" alt="Electron" height="20" /></td>
     <td>Simple app to time your Rubik's Cube solves</td>
     <td>2015</td>
   </tr>
@@ -144,25 +144,25 @@ My featured projects:
   <tr><th colspan="4" align="left">🛠️ CLI tools</th></tr>
   <tr>
     <td><a href="https://github.com/pablopunk/dot">dot</a></td>
-    <td><img src="https://skillicons.dev/icons?i=go" alt="Go" width="20" /></td>
+    <td><img src="https://skillicons.dev/icons?i=go" alt="Go" height="20" /></td>
     <td>All your apps, configs, and dotfiles in one place</td>
     <td>2024</td>
   </tr>
   <tr>
     <td><a href="https://github.com/pablopunk/bashy">bashy</a></td>
-    <td><img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="20" /></td>
+    <td><img src="https://skillicons.dev/icons?i=bash" alt="Bash" height="20" /></td>
     <td>Fast and simple git prompt for Bash & ZSH</td>
     <td>2017</td>
   </tr>
   <tr>
     <td><a href="https://github.com/pablopunk/truecolor">truecolor</a></td>
-    <td><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="20" /></td>
+    <td><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="20" /></td>
     <td>Test if your terminal supports true color</td>
     <td>2019</td>
   </tr>
   <tr>
     <td><a href="https://github.com/pablopunk/colortest">colortest</a></td>
-    <td><img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="20" /></td>
+    <td><img src="https://skillicons.dev/icons?i=bash" alt="Bash" height="20" /></td>
     <td>Quickly show all your terminal colors</td>
     <td>2017</td>
   </tr>
