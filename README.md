@@ -11,40 +11,49 @@ My featured projects:
 
 <table>
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="33.33%">
       <a href="https://swiftshift.app">
         <img src="https://raw.githubusercontent.com/pablopunk/SwiftShift/main/assets/icon.png" width="58" height="58" alt="Swift Shift" /><br />
         <b>Swift Shift</b>
       </a><br />
       <sub>Sweet window management for macOS</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="33.33%">
       <a href="https://github.com/pablopunk/nvm">
         <img src="https://raw.githubusercontent.com/pablopunk/nvm/main/src/backend/public/icon.png" width="53" height="53" alt="Nevermind" /><br />
         <b>Nevermind</b>
       </a><br />
       <sub>The command palette that extends itself</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="33.33%">
       <a href="https://github.com/pablopunk/spotifin">
         <img src="https://raw.githubusercontent.com/pablopunk/spotifin/main/assets/branding/app_icon.png" width="61" height="61" alt="Spotifin" /><br />
         <b>Spotifin</b>
       </a><br />
       <sub>Spotify-style player for Jellyfin. Everywhere</sub>
     </td>
-    <td align="center" width="20%">
+  </tr>
+  <tr>
+    <td align="center" width="33.33%">
       <a href="https://github.com/pablopunk/mousetrap">
         <img src="https://raw.githubusercontent.com/pablopunk/mousetrap/main/assets/AppIcon.png" width="64" height="64" alt="Mousetrap" /><br />
         <b>Mousetrap</b>
       </a><br />
       <sub>Get it? Keyboard-driven mouse for macOS</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="33.33%">
       <a href="https://github.com/pablopunk/pi.nvim">
         <img src="https://skillicons.dev/icons?i=neovim" width="53" height="53" alt="pi.nvim" /><br />
         <b>pi.nvim</b>
       </a><br />
       <sub>The only AI assistant that fits Neovim</sub>
+    </td>
+    <td align="center" width="33.33%">
+      <a href="https://drain.pablopunk.com">
+        <img src="https://raw.githubusercontent.com/pablopunk/drain/main/assets/crimson-mail/macos/AppIcon.iconset/icon_256x256.png" width="64" height="64" alt="drain" /><br />
+        <b>drain</b>
+      </a><br />
+      <sub>Keyboard-first email. Fast and small</sub>
     </td>
   </tr>
 </table>
@@ -89,6 +98,12 @@ My featured projects:
     <td><a href="https://github.com/pablopunk/spotifin">Spotifin</a> <sup>✨new</sup></td>
     <td><img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" height="20" /></td>
     <td>Spotify-style player for your Jellyfin library. Actually, ANY song 👀</td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://drain.pablopunk.com">drain</a> <sup>✨new</sup></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,apple" alt="Linux, Apple" height="20" /></td>
+    <td>Keyboard-first email with AI categories, written in Blood</td>
     <td>2026</td>
   </tr>
   <tr>
